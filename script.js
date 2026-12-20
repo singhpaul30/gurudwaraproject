@@ -237,25 +237,26 @@ const featuredEvents = {
   },
   guruNanak: {
     sv: {
-      label: "27–29 november 2026",
-      title: "Guru Nanak Dev Ji Parkash Purab – Akhand Path",
-      text: "Akhand Path med anledning av Guru Nanak Dev Jis Parkash Purab.",
-      time: "27–29 november 2026",
-      address: "Stockholm, Sverige"
+      label: "15-17 januari 2027",
+      title: "Guru Gobind Singh Ji Parkash Purab – Akhand Path",
+      text: "Akhand Path med anledning av Guru Gobind Singh Jis Parkash Purab.",
+      time: "15-17 januari 2027",
+      address: "Vallentunavägen 307, Stockholm, Sverige"
+
     },
     en: {
-      label: "November 27–29, 2026",
-      title: "Guru Nanak Dev Ji Parkash Purab – Akhand Path",
-      text: "Akhand Path in observance of Guru Nanak Dev Ji's Parkash Purab.",
-      time: "November 27–29, 2026",
-      address: "Stockholm, Sweden"
+      label: "January 15-17, 2027",
+      title: "Guru Gobind Singh Ji Parkash Purab – Akhand Path",
+      text: "Akhand Path in observance of Guru Gobind Singh Ji's Parkash Purab.",
+      time: "January 15-17, 2027",
+      address: "Vallentunavägen 307, Stockholm, Sweden"
     },
     pa: {
-      label: "27–29 ਨਵੰਬਰ 2026",
-      title: "ਸ੍ਰੀ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਪ੍ਰਕਾਸ਼ ਪੁਰਬ – ਅਖੰਡ ਪਾਠ",
-      text: "ਸ੍ਰੀ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੇ ਪ੍ਰਕਾਸ਼ ਪੁਰਬ ਦੇ ਸੰਬੰਧ ਵਿੱਚ ਅਖੰਡ ਪਾਠ।",
-      time: "27–29 ਨਵੰਬਰ 2026",
-      address: "ਸਟਾਕਹੋਮ, ਸਵੀਡਨ"
+      label: "15-17 ਜਨਵਰੀ 2027",
+      title: "ਸ੍ਰੀ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਪ੍ਰਕਾਸ਼ ਪੁਰਬ – ਅਖੰਡ ਪਾਠ",
+      text: "ਸ੍ਰੀ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦੇ ਪ੍ਰਕਾਸ਼ ਪੁਰਬ ਦੇ ਸੰਬੰਧ ਵਿੱਚ ਅਖੰਡ ਪਾਠ।",
+      time: "15-17 ਜਨਵਰੀ 2027",
+      address: "Vallentunavägen 307,ਸਟਾਕਹੋਮ, ਸਵੀਡਨ"
     }
   }
 };
@@ -264,7 +265,7 @@ const fallbackContent = {
   sv: {
     programs: [
       { day: "8 november 2026", title: "Bandi Chhor (Diwali)", description: "Bandi Chhor och Diwali firas tillsammans med Sangat.", time: "", link_url: "", link_label: "" },
-      { day: "27–29 november 2026", title: "Guru Nanak Dev Ji Parkash Purab – Akhand Path", description: "Akhand Path med anledning av Guru Nanak Dev Jis Parkash Purab.", time: "", link_url: "", link_label: "" },
+      { day: "15-17 januari 2027", title: "Guru Gobind Singh Ji Parkash Purab – Akhand Path", description: "Akhand Path med anledning av Guru Gobind Singh Jis Parkash Purab.", time: "", link_url: "", link_label: "" },
       { day: "Söndag", title: "Samlingsplats", description: "Kirtan, Katha, Ardas och gemensam Langar.", time: "Söndagar från kl. 10:00", link_url: "", link_label: "" },
       { day: "Söndagar", title: "Hemspråksundervisning för barn 6-16 år", description: "Punjabiundervisning för barn och ungdomar i en trygg och lärorik miljö.", time: "På söndagar", link_url: "", link_label: "" },
       { day: "Söndagar", title: "Kirtan- och musikundervisning", description: "Undervisning i kirtan och musik för barn och ungdomar som vill lära sig och delta.", time: "På söndagar", link_url: "", link_label: "" },
@@ -294,7 +295,7 @@ const fallbackContent = {
   en: {
     programs: [
       { day: "November 8, 2026", title: "Bandi Chhor (Diwali)", description: "Bandi Chhor and Diwali are celebrated together with the Sangat.", time: "", link_url: "", link_label: "" },
-      { day: "November 27–29, 2026", title: "Guru Nanak Dev Ji Parkash Purab – Akhand Path", description: "Akhand Path in observance of Guru Nanak Dev Ji's Parkash Purab.", time: "", link_url: "", link_label: "" },
+    { day: "January 15-17, 2027", title: "Guru Gobind Singh Ji Parkash Purab – Akhand Path", description: "Akhand Path in observance of Guru Gobind Singh Ji's Parkash Purab.", time: "", link_url: "", link_label: "" },
       { day: "Sunday", title: "Gathering place", description: "Kirtan, Katha, Ardas, and shared Langar.", time: "Sundays from 10:00", link_url: "", link_label: "" },
       { day: "Sundays", title: "Mother tongue classes for children ages 6-16", description: "Punjabi language teaching for children and youth in a safe and supportive environment.", time: "On Sundays", link_url: "", link_label: "" },
       { day: "Sundays", title: "Kirtan and music classes", description: "Teaching in kirtan and music for children and youth who want to learn and participate.", time: "On Sundays", link_url: "", link_label: "" },
@@ -324,7 +325,7 @@ const fallbackContent = {
   pa: {
     programs: [
       { day: "8 ਨਵੰਬਰ 2026", title: "ਬੰਦੀ ਛੋੜ ਦਿਵਸ (ਦੀਵਾਲੀ)", description: "ਬੰਦੀ ਛੋੜ ਦਿਵਸ ਅਤੇ ਦੀਵਾਲੀ ਸੰਗਤ ਨਾਲ ਮਿਲ ਕੇ ਮਨਾਏ ਜਾਣਗੇ।", time: "", link_url: "", link_label: "" },
-      { day: "27–29 ਨਵੰਬਰ 2026", title: "ਸ੍ਰੀ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਪ੍ਰਕਾਸ਼ ਪੁਰਬ – ਅਖੰਡ ਪਾਠ", description: "ਸ੍ਰੀ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੇ ਪ੍ਰਕਾਸ਼ ਪੁਰਬ ਦੇ ਸੰਬੰਧ ਵਿੱਚ ਅਖੰਡ ਪਾਠ।", time: "", link_url: "", link_label: "" },
+      { day: "15-17 ਜਨਵਰੀ 2027", title: "ਸ੍ਰੀ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਪ੍ਰਕਾਸ਼ ਪੁਰਬ – ਅਖੰਡ ਪਾਠ", description: "ਸ੍ਰੀ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦੇ ਪ੍ਰਕਾਸ਼ ਪੁਰਬ ਦੇ ਸੰਬੰਧ ਵਿੱਚ ਅਖੰਡ ਪਾਠ।", time: "", link_url: "", link_label: "" },
       { day: "ਐਤਵਾਰ", title: "ਸੰਗਤ ਦਾ ਸਥਾਨ", description: "ਕੀਰਤਨ, ਕਥਾ, ਅਰਦਾਸ ਅਤੇ ਸਾਂਝਾ ਲੰਗਰ।", time: "ਐਤਵਾਰ ਸਵੇਰੇ 10 ਵਜੇ ਤੋਂ", link_url: "", link_label: "" },
       { day: "ਐਤਵਾਰ", title: "ਬੱਚਿਆਂ 6-16 ਸਾਲ ਲਈ ਮਾਤ੍ਰ-ਭਾਸ਼ਾ ਕਲਾਸਾਂ", description: "ਬੱਚਿਆਂ ਅਤੇ ਯੁਵਾਂ ਲਈ ਸੁਰੱਖਿਅਤ ਅਤੇ ਹੌਸਲਾ-ਅਫ਼ਜ਼ਾਈ ਮਾਹੌਲ ਵਿੱਚ ਪੰਜਾਬੀ ਭਾਸ਼ਾ ਦੀ ਪੜ੍ਹਾਈ।", time: "ਐਤਵਾਰ ਨੂੰ", link_url: "", link_label: "" },
       { day: "ਐਤਵਾਰ", title: "ਕੀਰਤਨ ਅਤੇ ਸੰਗੀਤ ਕਲਾਸਾਂ", description: "ਉਹ ਬੱਚਿਆਂ ਅਤੇ ਯੁਵਾਂ ਲਈ ਕੀਰਤਨ ਅਤੇ ਸੰਗੀਤ ਦੀ ਪੜ੍ਹਾਈ ਜੋ ਸਿੱਖਣਾ ਅਤੇ ਭਾਗ ਲੈਣਾ ਚਾਹੁੰਦੇ ਹਨ।", time: "ਐਤਵਾਰ ਨੂੰ", link_url: "", link_label: "" },
